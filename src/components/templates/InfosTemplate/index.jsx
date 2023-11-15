@@ -4,9 +4,11 @@ import Footer from "../../organisms/Footer"
 
 export default function InfosTemplate({ datas }) {
 
+    const location = { home: false , about: false };
+
     return (
         <>
-            <Header />
+            <Header location={location} />
             <Details datas={datas} />
             <Footer />
         </>
